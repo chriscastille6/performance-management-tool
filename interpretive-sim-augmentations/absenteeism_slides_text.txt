@@ -1,0 +1,213 @@
+Costing Absenteeism
+Materials Needed:
+1. Absenteeism Cost Calculator
+2. (optional) Paper and Pencil
+
+What is absenteeism and how costly is
+it?
+Absenteeism is defined
+simply as workers
+missing a scheduled
+period of work
+regardless of the
+reason.
+This report from 2013
+suggests that the costs
+per employee varies
+between $500 and
+$5000.
+How could we
+estimate these costs?
+
+For the full summary, see this link:
+https://tinyurl.com/vxuj28
+
+Example: We Care Hospital
+Average Employee Size: 3,000
+Hours Lost to Absenteeism: 88,200
+Cost per employee: $1,554.45
+Overall absenteeism costs: $4,663,771.40
+
+Step 1: Estimate the Total Hours Lost
+to Absenteeism
+Our data suggest that approximately 88,200 employee-hours
+have been lost due to absenteeism for all reasons except
+vacations and holidays during the last year (N = 3,000).
+Employees are scheduled to work 40 hrs. each work.
+Employees are given 3 weeks vacation. Therefore, they work
+49 weeks out of the year.
+Total Scheduled Work Hours: 5,880,000
+(# hrs. worked each week X # wks per year X # ees)
+Total Working Days in a Year: 245
+Absenteeism Rate: 1.5%
+Note: The data in red are entered into the absenteeism
+calculator.
+
+Now finish on your own and ask
+for help if needed!
+
+Step 2: Compensation for Absent
+Employees’ Time
+If absent workers are paid, then you’ll have to take this
+step. Our internal research estimates that absenteeism
+rates vary by occupational groups (blue collar vs. clerical
+vs. management and professional). The following table
+offers a breakdown:
+Occupational
+Group
+
+Average Percent
+of Total
+Absenteeism
+
+Average Hourly
+Wage
+
+Weighted Average
+Hourly Wage
+
+Blue Collar
+
+0.60
+
+$26.20
+
+$15.72
+
+Clerical
+
+0.30
+
+$18.90
+
+$5.67
+
+Management and
+Professional
+
+0.10
+
+$42.40
+
+$4.24
+
+Total
+
+$25.63
+
+Step 3: Benefits for Absent Employees
+This includes profit sharing, pensions, health and life insurance, paid
+vacations and holidays, etc. One procedure for doing this involves dividing
+the total cost of benefits per employee per week by the number of hours
+worked each week.
+1. First, compute the weekly cost of benefits per employee (assume the
+average hourly wage per employee is $25.63 per hour X 1960 (hours
+paid for per year), or $50,234.80. Further assume the following:
+1.
+2.
+3.
+
+Average annual salary X 39% = Average cost of benefits per employee per
+year (or $50,234.80 X 0.39 = $19,591.57)
+Average cost of benefits per year per employee / 49 weeks per year =
+Average weekly cost of benefits per employee (or $19,591.57/49 = $399.83)
+Average weekly cost of benefits per employee / hours worked per week =
+Cost of benefits per hour per employee ($399.83 / 40 = $10.00, rounded)
+
+HR Costing automatically does this when you add in the “Additional cost of
+employee benefit,” which in our case is 39%.
+
+Step 4: Total Compensation for Absent
+Employees’ Time
+This involves computing the total compensation
+(or fully-loaded cost) lost per hour per absent
+employee (see pg. 62), which is determined by
+adding the weighted average hourly wage /
+salary per employee to the cost of employee
+benefits per hour per employee. In our case:
+1. $25.63 + $10.00 = $35.63
+
+The excel tool does this for you automatically.
+
+Step 5: Total Compensation Cost for
+All Absent Employees
+Compute the total compensation lost to absent
+employees by aggregating over all employeehours lost. In our case:
+1. 88,200 X $35.63 = $3,142,566.00
+
+The excel tool does this for you automatically.
+
+Step 6: Supervisory Time Spent on
+Absence Management
+Estimate the total number of supervisory hours
+lost to employee absenteeism for the period.
+Suppose you have survey data estimating that
+supervisors spend an average of 3.4 hours a
+week managing absences (3.4 / 5 days per week
+= 0.68 hours per day, or 40.8 minutes per day).
+If 100 supervisors deal with absenteeism and
+there are 245 working days in the year, this
+equals (0.68 hrs./day X 100 sups. X 245 days =)
+16,660 hours.
+
+Step 7: Pay Level for Supervisors
+Compute the average hourly wage rates for
+supervisors, including benefits. For our case, this
+is:
+1. Average hourly supervisory salary
+$31.79
+2. Cost of benefits per hour (39% of salary)
++$12.40
+3. Total compensation per hour per sup
+$44.19
+
+Step 8: Total Supervisor Paid Time
+Spent on Absence
+Compute total supervisor salaries lost to
+problems of managing absenteeism (16,660
+supervisory hours lost to employee absenteeism
+X $44.19 = $736,205.40).
+HR Costing Excel Sheet does this for you
+automatically.
+
+Step 9: Costs of Substitute Employees
+If replacement workers are used, then calculate
+the costs associated with these workers (e.g.,
+number of workers X average salary = costs of
+substitute employees).
+For our purposes, assume that your organization
+incurs $385,000 per year for substitute
+employees.
+You can enter the above as 1 temp employee costs the company $385,000. That way the formula remains intact.
+
+Step 10: Costs of Reduced Quantity or
+Quality of Work Outputs
+This is the difference in performance quantity or
+quality between employees who regularly work
+and their substitute counterparts. This is
+difficult to estimate, but can be done.
+For our purposes, assume that productivity
+losses and inefficient materials usage as a result
+of absenteeism caused an estimated financial
+loss of $400,000 for the year.
+
+Step 11: Total Absenteeism Costs
+This involves adding the individual costs
+pertaining to wages and salaries, benefits,
+supervisory salaries, substitute employees, and
+the costs of reduced quantity and quality (items
+5, 8, 9, and 10).
+HR Costing Excel Sheet does this for you
+automatically.
+
+Step 12: Total Costs per Employee per
+Year
+Compute the total estimated cost of absenteeism
+per employee per year.
+You should have $1,554.45 in cost per employee.
+Overall cost are $4,663,771.40.
+If you did not reach this result, please check your
+work. If you are close, then the issue is probably a
+rounding error.
+
+

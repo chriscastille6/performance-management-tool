@@ -1,0 +1,7 @@
+"Scenario","Turnover_Cost","Turnover_Rate","Absenteeism_Cost","Absenteeism_Rate","HC_ROI","HC_ROI_per_Employee","Status"
+"Normal Operations",830438,15,1433298,1.92,216.96,114083,"PASS"
+"High Turnover Scenario",5719875,30,3757323,1.92,216.96,114083,"PASS"
+"Low Turnover, High Absenteeism",50712,5,844341,3.61,234.17,116792,"PASS"
+"Functional Turnover (Negative Performance Difference)",52344,12,717489,1.92,236.13,117083,"PASS"
+"Small Organization (Edge Case)",4920,20,18925,2.4,242.47,118000,"PASS"
+"Large Organization (Edge Case)",23087000,8,45995000,1.44,217.46,114167,"PASS"
